@@ -1,11 +1,8 @@
 # Project Proposal
-
-***
-## GROUP NAME: Group 3
-
+##### Link to GoogleDoc submitted to Terra on 9/16/17
+### GROUP NAME: Group 3
 ### PROJECT NAME (working title): 
 #### CodaTunes 
-
 ### TEAM MEMBERS: 
 * #### Stacy Feldstein
 * #### James Gildersleeve

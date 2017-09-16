@@ -1,5 +1,5 @@
 # Project Proposal
-##### Link to GoogleDoc submitted to Terra on 9/16/17
+##### [Link to GoogleDoc submitted to Terra on 9/16/17](https://docs.google.com/document/d/1opDYASMGQgXu_l-x52JQJ2T82V8UBB-q1x28B1D2nMs/edit)
 ### GROUP NAME: Group 3
 ### PROJECT NAME (working title): 
 #### CodaTunes 

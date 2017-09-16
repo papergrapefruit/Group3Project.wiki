@@ -16,7 +16,7 @@
 #### Users can save the randomly generated music to their account and play them again later.
 
 ### PLANNED TECHNOLOGIES TO BE USED:
-### VexFlow (open-source online music notation rendering -API)
+### [VexFlow](http://www.vexflow.com/)(open-source online music notation rendering -API)
 
 ### REQUIRED: 
 * #### Node and Express Web Server

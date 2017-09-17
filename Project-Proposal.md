@@ -4,10 +4,10 @@
 ### PROJECT NAME (working title): 
 #### CodaTunes 
 ### TEAM MEMBERS: 
-* #### Stacy Feldstein
-* #### James Gildersleeve
-* #### Adam Haag
-* #### Robert Benjamin
+* #### Stacy F
+* #### James G
+* #### Adam H
+* #### Robert B
 
 ### PROJECT FUNCTIONALITY:
 #### This app will help users develop their sight-reading ability by generating random musical progressions. 
